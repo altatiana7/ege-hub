@@ -28,6 +28,9 @@ li a:hover{border-color:var(--card-ink);color:var(--card-ink);text-decoration:un
 .interview{--card-bg:#e5eafb;--card-ink:#39478e}
 .photos{--card-bg:#dff2f2;--card-ink:#145961}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
+li a{aspect-ratio:1;min-height:0;height:100%;flex-direction:column;justify-content:center;text-align:center;gap:.45rem;padding:.6rem;font-size:clamp(.85rem,2vw,1.05rem);line-height:1.25}
+@media(max-width:360px){ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
