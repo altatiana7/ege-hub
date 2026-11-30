@@ -57,6 +57,19 @@ li a{container-type:inline-size;display:grid;align-content:center;justify-items:
 li a small,li a strong{max-width:100%;overflow-wrap:anywhere}
 li a small{font-size:clamp(.58rem,9cqi,.7rem);line-height:1.2;color:#fff;font-weight:500}
 li a strong{font-size:clamp(.63rem,10.3cqi,.9rem);line-height:1.18;font-weight:700}
+:root{--accent:#35564e;--text:#1f2b28}
+body{background:#f1f3f0}
+header{background:transparent;border-bottom:1px solid #dce3df}
+header a{color:#35564e;font-size:.78rem;font-weight:650}
+h1{font-family:system-ui,sans-serif;color:#243630;font-weight:730;letter-spacing:-.055em}
+p{color:#54635d;font-size:.8rem}
+li a{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.32rem;padding:.62rem;background:#fdfefc;color:#263530;border:1px solid #d8e0db;border-top:3px solid var(--tile);border-radius:.6rem;transition:background-color .15s,border-color .15s}
+li a:hover{background:#e9eeea;color:#172721;filter:none;border-color:var(--tile);text-decoration:none}
+li a:focus-visible{outline-color:var(--tile)}
+li a small{color:var(--tile);font-weight:700;text-align:left}
+li a strong{font-weight:680}
+.reading{--tile:#38637c}.grammar{--tile:#6a5679}.words{--tile:#42684f}.writing{--tile:#815368}
+.aloud{--tile:#895b42}.questions{--tile:#775e39}.interview{--tile:#535884}.photos{--tile:#316e69}
 </style>
 </head>
 <body>
