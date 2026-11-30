@@ -17,7 +17,16 @@ h1{color:var(--accent);font-family:Georgia,serif;font-size:clamp(2.25rem,6vw,4re
 p{color:var(--muted);font-size:1.125rem;margin:.75rem 0 1.75rem}
 ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.75rem}
 li a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:.65rem;background:var(--paper);color:var(--text);font-size:1.1rem;font-weight:600;text-decoration:none}
-li a:hover{border-color:var(--accent);color:var(--accent)}
+li a{background:var(--card-bg);color:var(--card-ink);border-color:transparent;border-inline-start:5px solid var(--card-ink)}
+li a:hover{border-color:var(--card-ink);color:var(--card-ink);text-decoration:underline}
+.reading{--card-bg:#e3effc;--card-ink:#174578}
+.grammar{--card-bg:#f1e7fa;--card-ink:#633280}
+.words{--card-bg:#dff4e9;--card-ink:#1d6348}
+.writing{--card-bg:#fae7ed;--card-ink:#802c4d}
+.aloud{--card-bg:#fce8d7;--card-ink:#853c18}
+.questions{--card-bg:#faefcf;--card-ink:#73520e}
+.interview{--card-bg:#e5eafb;--card-ink:#39478e}
+.photos{--card-bg:#dff2f2;--card-ink:#145961}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 </style>
 </head>
@@ -27,11 +36,19 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 <h1>EGE Hub</h1>
 <p>Подготовка к ЕГЭ</p>
 <ul>
-<li><a href="/Tatyana-English-Hub/ege-trainers/">Тренажёры ЕГЭ <span aria-hidden="true">→</span></a></li>
-<li><a href="/Tatyana-English-Hub/ege-trainers/reading-12-18.html">Чтение 12–18 <span aria-hidden="true">→</span></a></li>
-<li><a href="./ege-trainers/write37-letters.html">Письмо 37 <span aria-hidden="true">→</span></a></li>
-<li><a href="/Tatyana-English-Hub/ege-trainers/task1-reading-aloud.html">Устная часть · чтение вслух <span aria-hidden="true">→</span></a></li>
-<li><a href="./ege-trainers/grammar-19-24.html">Грамматика 19–24 <span aria-hidden="true">→</span></a></li>
+<li class="reading"><a href="/Tatyana-English-Hub/ege-trainers/reading-12-18.html">Чтение 12–18 <span aria-hidden="true">→</span></a></li>
+<li class="grammar"><a href="/ege-hub/ege-trainers/grammar-19-24.html">Грамматика 19–24 <span aria-hidden="true">→</span></a></li>
+<li class="words"><a href="/Tatyana-English-Hub/ege-trainers/word-formation-25-29.html">Словообразование 25–29 · вариант 1 <span aria-hidden="true">→</span></a></li>
+<li class="words"><a href="/Tatyana-English-Hub/ege-trainers/word-formation-25-29-v2.html">Словообразование 25–29 · вариант 2 <span aria-hidden="true">→</span></a></li>
+<li class="writing"><a href="/ege-hub/ege-trainers/write37-letters.html">Письмо · задание 37 <span aria-hidden="true">→</span></a></li>
+<li class="writing"><a href="/Tatyana-English-Hub/ege-trainers/writing-37-38.html?v=20261130mr38">Письмо и эссе · задания 37–38 <span aria-hidden="true">→</span></a></li>
+<li class="aloud"><a href="/Tatyana-English-Hub/ege-trainers/task1-reading-aloud.html?v=2">Задание 1 · Чтение вслух <span aria-hidden="true">→</span></a></li>
+<li class="questions"><a href="/Tatyana-English-Hub/ege-speaking-task2/">Задание 2 · Прямые вопросы <span aria-hidden="true">→</span></a></li>
+<li class="interview"><a href="/Tatyana-English-Hub/ege-trainers/task3-interview-voice-1.html">Задание 3 · Интервью с аудио · часть 1 <span aria-hidden="true">→</span></a></li>
+<li class="interview"><a href="/Tatyana-English-Hub/ege-trainers/task3-interview-voice-2.html">Задание 3 · Интервью с аудио · часть 2 <span aria-hidden="true">→</span></a></li>
+<li class="interview"><a href="/Tatyana-English-Hub/ege-trainers/task3-interview-text.html">Задание 3 · Интервью с текстом вопросов <span aria-hidden="true">→</span></a></li>
+<li class="photos"><a href="/Tatyana-English-Hub/ege-trainers/task4-photos.html">Задание 4 · Сравнение фотографий <span aria-hidden="true">→</span></a></li>
+<li class="photos"><a href="/Tatyana-English-Hub/ege-trainers/task4-compare.html">Задание 4 · Тренажёр с фотографиями <span aria-hidden="true">→</span></a></li>
 </ul>
 </main>
 </body>
