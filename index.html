@@ -37,6 +37,22 @@ li a:hover{color:#fff;filter:brightness(.9)}
 .questions{--tile:#805303}
 .interview{--tile:#403caa}
 .photos{--tile:#066b72}
+header a{min-height:2.3rem}
+.wrap{width:min(100% - 1.25rem,60rem)}
+main{padding:.55rem 0 .65rem}
+h1{font-size:clamp(1.65rem,4vw,2.3rem);line-height:1.05}
+p{margin:.22rem 0 .55rem;font-size:.95rem}
+ul{gap:.45rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+li a{padding:.35rem;font-size:clamp(.74rem,2.7vw,.95rem);border-radius:.65rem}
+li a span{display:none}
+@media(min-width:600px){
+  ul{--tile-size:min(calc((100% - 1.8rem)/5),calc((100dvh - 7.4rem)/3),10rem);grid-template-columns:repeat(5,minmax(0,var(--tile-size)));justify-content:center}
+  h1,p{text-align:center}
+}
+@media(min-width:920px){
+  ul{--tile-size:min(calc((100% - 2.7rem)/7),calc((100dvh - 7.4rem)/2),10rem);grid-template-columns:repeat(7,minmax(0,var(--tile-size)))}
+  li a{font-size:clamp(.8rem,1.4vw,1.02rem)}
+}
 </style>
 </head>
 <body>
