@@ -17,20 +17,26 @@ h1{color:var(--accent);font-family:Georgia,serif;font-size:clamp(2.25rem,6vw,4re
 p{color:var(--muted);font-size:1.125rem;margin:.75rem 0 1.75rem}
 ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.75rem}
 li a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:.65rem;background:var(--paper);color:var(--text);font-size:1.1rem;font-weight:600;text-decoration:none}
-li a{background:var(--card-bg);color:var(--card-ink);border-color:transparent;border-inline-start:5px solid var(--card-ink)}
-li a:hover{border-color:var(--card-ink);color:var(--card-ink);text-decoration:underline}
-.reading{--card-bg:#e3effc;--card-ink:#174578}
-.grammar{--card-bg:#f1e7fa;--card-ink:#633280}
-.words{--card-bg:#dff4e9;--card-ink:#1d6348}
-.writing{--card-bg:#fae7ed;--card-ink:#802c4d}
-.aloud{--card-bg:#fce8d7;--card-ink:#853c18}
-.questions{--card-bg:#faefcf;--card-ink:#73520e}
-.interview{--card-bg:#e5eafb;--card-ink:#39478e}
-.photos{--card-bg:#dff2f2;--card-ink:#145961}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
-li a{aspect-ratio:1;min-height:0;height:100%;flex-direction:column;justify-content:center;text-align:center;gap:.45rem;padding:.6rem;font-size:clamp(.85rem,2vw,1.05rem);line-height:1.25}
-@media(max-width:360px){ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+body{background:#edf0f5}
+header{background:#17233b;border:0}
+header a{color:#fff}
+h1{color:#17233b}
+main{padding:clamp(1.5rem,4vw,3rem) 0}
+ul{gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr))}
+li{min-width:0}
+li a{height:auto;aspect-ratio:1;background:var(--tile);color:#fff;border:0;border-radius:1rem;position:relative;justify-content:center;padding:1rem .8rem 1.6rem;font-size:clamp(.95rem,2.2vw,1.13rem);font-weight:750;box-shadow:0 4px 9px #17233b24;text-wrap:balance}
+li a span{position:absolute;bottom:.45rem;right:.75rem;font-size:1.2rem}
+li a:hover{color:#fff;filter:brightness(.9)}
+@media(max-width:420px){ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}}
+.reading{--tile:#1856a4}
+.grammar{--tile:#7636a4}
+.words{--tile:#14704f}
+.writing{--tile:#a22456}
+.aloud{--tile:#ab401d}
+.questions{--tile:#805303}
+.interview{--tile:#403caa}
+.photos{--tile:#066b72}
 </style>
 </head>
 <body>
